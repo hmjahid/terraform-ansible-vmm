@@ -1,0 +1,24 @@
+# Terraform state files
+*.tfstate
+*.tfstate.backup
+.terraform/
+
+# Terraform plan files
+tfplan
+
+# Ansible cache and inventory
+ansible/inventory.ini
+ansible/__pycache__/
+
+# Editor backups
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
